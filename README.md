@@ -22,13 +22,6 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 - Degree in ICT
 
 
-## Hobbies
-- Tinkering with Linux & recreational programming
-- TTRPG Design
-- Music Composition/Recording/Production
-- Martial Arts
-- Dabbling
-
 ## Current Tech
 - **Favorite Programming Language:** Odin
 - **Also can do:** Rust, C++, Go
@@ -38,3 +31,11 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 - **Debugger:** RAD
 - **Cloud AI:** Claude
 - **Local AI:** Qwen 4
+
+
+## Hobbies
+- Tinkering with Linux & recreational programming
+- TTRPG Design
+- Music Composition/Recording/Production
+- Martial Arts
+- Dabbling
