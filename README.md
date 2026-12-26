@@ -29,7 +29,7 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 - Martial Arts
 - Dabbling
 
-## Current Stack
+## Current Tech
 - **Favorite Programming Language:** Odin
 - **Also can do:** Rust, C++, Go
 - **Scripting:** Python, JavaScript/TypeScript, Bash
