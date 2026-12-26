@@ -31,7 +31,7 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 
 ## Current Stack
 - **Favorite Programming Language:** Odin
-- n**Also can do:** Rust, C++, Go
+- **Also can do:** Rust, C++, Go
 - **Scripting:** Python, JavaScript/TypeScript, Bash
 - **Code Editor** Neovim/Zed
 - **Terminal:** Ghostty/Herdr
