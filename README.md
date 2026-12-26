@@ -14,3 +14,28 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
+_Qualifications_
+In charge of reliability/observaibility/deployment/management on 12+ servers.
+- Software/DevOps Engineer at Kuori Oy with 4+ years of experience
+- Degree in ICT
+
+
+_Hobbies_
+- Tinkering with Linux & 
+- TTRPG Design
+- Music Composition/Recording/Production
+- Martial Arts
+- Dabbling
+
+_Stack_
+**Favorite Programming Language:** Odin
+**Also can do:** Rust, C++, Go
+**Scripting:** Python, JavaScript/TypeScript, Bash
+**Code Editor** Neovim/Zed
+**Terminal:** Ghostty/Herdr
+**Debugger:** RAD
+**Cloud AI:** Claude
+**Local AI:** Qwen 4
