@@ -23,7 +23,7 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 
 
 ## Hobbies
-- Tinkering with Linux & 
+- Tinkering with Linux & recreational programming
 - TTRPG Design
 - Music Composition/Recording/Production
 - Martial Arts
