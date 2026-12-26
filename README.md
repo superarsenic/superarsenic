@@ -16,21 +16,20 @@ Here are some ideas to get you started:
 -->
 
 
-
-_Qualifications_
+## Qualifications
 In charge of reliability/observaibility/deployment/management on 12+ servers.
 - Software/DevOps Engineer at Kuori Oy with 4+ years of experience
 - Degree in ICT
 
 
-_Hobbies_
+## Hobbies
 - Tinkering with Linux & 
 - TTRPG Design
 - Music Composition/Recording/Production
 - Martial Arts
 - Dabbling
 
-_Stack_
+## Current Stack
 **Favorite Programming Language:** Odin
 **Also can do:** Rust, C++, Go
 **Scripting:** Python, JavaScript/TypeScript, Bash
