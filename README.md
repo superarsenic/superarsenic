@@ -22,10 +22,7 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 - Degree in ICT
 
 
-## Current Tech
-- **Favorite Programming Language:** Odin
-- **Also can do:** Rust, C++, Go
-- **Scripting:** Python, JavaScript/TypeScript, Bash
+## Current Tools
 - **Code Editor** Neovim/Zed
 - **Terminal:** Ghostty/Herdr
 - **Debugger:** RAD
