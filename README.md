@@ -23,7 +23,7 @@ In charge of reliability/observaibility/deployment/management on 12+ servers.
 
 
 ## Current Tools
-- **Code Editor** Neovim/Zed
+- **Code Editor:** Neovim/Zed
 - **Terminal:** Ghostty/Herdr
 - **Debugger:** RAD
 - **Cloud AI:** Claude
