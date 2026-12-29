@@ -20,6 +20,7 @@ Here are some ideas to get you started:
 In charge of reliability/observaibility/deployment/management on 12+ servers.
 - Software/DevOps Engineer at Kuori Oy with 4+ years of experience
 - Degree in ICT
+- Chillin' ☕
 
 
 ## Current Tools
