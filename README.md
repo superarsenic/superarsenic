@@ -1,4 +1,4 @@
-
+Interested in Systems Design & Programming. Odin, C++, Rust. Currently working on Odist and a couple of secret projects.
 
 <!--
 **Shocklordt/Shocklordt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
